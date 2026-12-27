@@ -2,8 +2,7 @@
 !/.gitignore
 !/.gitattributes
 !/build.json
-!/plugin-source/
-!/plugin-source/**
+!/BossesGetLegendaries_DISTR.ini
 !/Bosses\ Get\ Legendaries.manifest.json
 !/.github/
 !/.github/**
